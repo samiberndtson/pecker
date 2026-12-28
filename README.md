@@ -6,7 +6,7 @@ Pecker is a highly concurent port scanner written in Go that can scan all 65535 
 
 ### Installation
 ```bash
-go install https://github.com/samiberndtson/pecker/cmd/pecker@latest
+go install github.com/samiberndtson/pecker/cmd/pecker@latest
 ```
 
 ### Examples
